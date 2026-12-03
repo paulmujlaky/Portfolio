@@ -1,0 +1,71 @@
+{
+
+	"name": "Paul Ujlaky",
+	"role": "Student & Full-Stack Software Engineer",
+
+	"links": [
+
+		{ "label": "GitHub", "href": "https://github.com/paulmujlaky" },
+		{ "label": "LinkedIn", "href": "https://www.linkedin.com/in/paul-ujlaky-402955228/" }
+
+	],
+
+	"featured": [
+
+		{
+
+			"title": "GraniteOS",
+
+			"summary": "A set of Zig operating systems",
+			"detail": "Functional, educational, and fully open source operating systems built to be demos, explorations, and power workflows.",
+			"years": "2026 – Now",
+
+			"href": "https://graniteos.org",
+
+			"image": "graniteos",
+			"alt": "GraniteOS 3 desktop with the About window open over Settings"
+
+		},
+
+		{
+
+			"title": "Food Waste App",
+
+			"summary": "Expanding software at Fairfield University",
+			"detail": "An app built with a student team that connects students with surplus food with built-in accounts, roles, notifications and analytics.",
+			"years": "2025 – Now",
+
+			"image": "food-waste",
+			"alt": "FoodWaster home screen with a campus event map, beside the dietary preferences screen"
+
+		}
+
+	],
+	"projects": [
+
+		{ "title": "OVERTURE", "summary": "Uncompromising music apps", "years": "2025 – Now" },
+		{ "title": "Full-Thrust", "summary": "Realistic spaceflight simulation", "years": "2026 – Now", "href": "https://github.com/paulmujlaky/Full-Thrust" },
+		{ "title": "National Cyber League", "summary": "Ranked 96th out of 3000+ teams", "years": "Fall 2026" },
+		{ "title": "Agentic harnesses", "summary": "Powering coding and always-on agents", "years": "2026 – Now" }
+
+	],
+
+	"experience": [
+
+		{ "title": "Software Engineer", "summary": "School of Engineering & Computing", "years": "2026 – Now" },
+		{ "title": "Computer Science TA", "summary": "Fairfield University", "years": "2026 – Now" },
+		{ "title": "Founder & Developer", "summary": "Sprout Software", "years": "2023 – 2026" },
+		{ "title": "Fairfield University", "summary": "Computer Science, Mathematics minor" }
+
+	],
+
+	"contact": [
+
+		{ "title": "Email", "summary": "paulmujlaky@pm.me", "href": "mailto:paulmujlaky@pm.me" },
+		{ "title": "GitHub", "summary": "github.com/paulmujlaky", "href": "https://github.com/paulmujlaky" },
+		{ "title": "LinkedIn", "summary": "in/paul-ujlaky", "href": "https://www.linkedin.com/in/paul-ujlaky-402955228/" },
+		{ "title": "Location", "summary": "Brooklyn, NY" }
+
+	]
+
+}

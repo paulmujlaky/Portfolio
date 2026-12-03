@@ -1,0 +1,38 @@
+{
+
+	"albums": {
+
+		"fairfield-26": { "url": "https://photos.app.goo.gl/1aodmwJm9uabFZZ16", "caption": "Fairfield, 2026" },
+		"dumbo-26": { "url": "https://photos.app.goo.gl/AVincgZjpMxgTeeS8", "caption": "Dumbo, 2026" },
+		"snow-25": { "url": "https://photos.app.goo.gl/UcYTmLCoF3hR8ieA6", "caption": "First snow, 2025" },
+		"fairfield-25": { "url": "https://photos.app.goo.gl/zAERUhRtyZ9KPohD6", "caption": "Fairfield, 2025" }
+
+	},
+
+	"hero": [
+
+		{ "album": "fairfield-26", "index": 37, "id": "AF1QipOfD3cRloSP2nJHvQ_RW-6fwsM9417nY6lKVqhM" },
+		{ "album": "dumbo-26", "index": 41, "id": "AF1QipOpckWeZCd3DmKY6YzpAwtm85SJDx2W0CbhPwtU" },
+		{ "album": "snow-25", "index": 18, "id": "AF1QipO10aMx70CFFhXXYhN13AkShgJAtKIS2GwRrQkX" },
+		{ "album": "fairfield-25", "index": 11, "id": "AF1QipPZZLJGO5gkAjT2i87HK-MY1lKkBRe7CdXGxDfu" }
+
+	],
+
+	"strip": [
+
+		{ "album": "dumbo-26", "index": 12, "id": "AF1QipP-Lo_taUrnXQB-BLdQG6taF_zRgq0yDftQxWMY" },
+		{ "album": "fairfield-26", "index": 21, "id": "AF1QipOgo3bKyE5ozyrkXGoKUDl8v3iUSsbfd_s7EvZb" },
+		{ "album": "dumbo-26", "index": 22, "id": "AF1QipNeo97LaiI5h9Gm5uOHy_pcDgd0Bt5iYP4K997c" },
+		{ "album": "snow-25", "index": 13, "id": "AF1QipNzebKYaVfait1Mi2PkW7H3wlfPwvYj6pJk_Zwy" },
+		{ "album": "fairfield-25", "index": 11, "id": "AF1QipPZZLJGO5gkAjT2i87HK-MY1lKkBRe7CdXGxDfu" },
+		{ "album": "fairfield-26", "index": 31, "id": "AF1QipN7jvlf23wp3e3g7Tq-xgDQLMPM9lYEu72z0nm8" },
+		{ "album": "dumbo-26", "index": 40, "id": "AF1QipO6YYoO4MhI1gDOvPOiSh6MkmkKEkn92-NWeoHu" },
+		{ "album": "fairfield-25", "index": 66, "id": "AF1QipO7kz86bqRGwxWbtea1e4VQlNNHRFwuklEICYbi" },
+		{ "album": "snow-25", "index": 22, "id": "AF1QipNkpileo46QE1WCea0SUxIjBrHPNoC3Z0vkV6_Q" },
+		{ "album": "fairfield-26", "index": 12, "id": "AF1QipMXW6q80F3C3qQ-xw2ghKoooq2NRzl6kNmZ0rr6" },
+		{ "album": "dumbo-26", "index": 15, "id": "AF1QipMIb9YvNUJGiRTghVCLgpFqQTcJt3kIzmIvhIa9" },
+		{ "album": "fairfield-25", "index": 63, "id": "AF1QipNyOGa_6XWlBRMLTZdkzsmm6XF-T0lE5DBI0HGH" }
+
+	]
+
+}
