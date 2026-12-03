@@ -1,13 +1,4 @@
-<!-- Lucide "aperture" icon, ISC license -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
 	<rect width="32" height="32" rx="7" fill="#0b0b0b"/>
-	<g transform="translate(4 4)" fill="none" stroke="#ececec" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-		<circle cx="12" cy="12" r="10"/>
-		<path d="m14.31 8 5.74 9.94"/>
-		<path d="M9.69 8h11.48"/>
-		<path d="m7.38 12 5.74-9.94"/>
-		<path d="M9.69 16 3.95 6.06"/>
-		<path d="M14.31 16H2.83"/>
-		<path d="m16.62 12-5.74 9.94"/>
-	</g>
+	<path d="M20.82 12.32Q20.82 11.19 20.44 10.45Q20.05 9.7 19.08 9.33Q18.11 8.97 16.36 8.97H11.61L11.18 6.5H17.21Q19.94 6.5 21.56 7.21Q23.19 7.91 23.91 9.21Q24.62 10.5 24.62 12.28Q24.62 14 23.93 15.33Q23.24 16.65 21.71 17.41Q20.19 18.16 17.67 18.16H11.09L11.61 15.73H17.24Q18.4 15.73 19.2 15.38Q19.99 15.03 20.41 14.28Q20.82 13.52 20.82 12.32ZM13.73 6.5V23.38L16.28 24V25.5H7.38V24L9.94 23.38V8.62L7.38 8V6.5Z" fill="#ececec"/>
 </svg>
