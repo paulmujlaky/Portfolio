@@ -14,14 +14,21 @@ func staticHandler(dist fs.FS) http.Handler {
 
 		name := strings.TrimPrefix(r.URL.Path, "/")
 
-		if name == "" || name == "index.html" {
+		info, err := fs.Stat(dist, name)
 
-			w.Header().Set("Cache-Control", "no-cache")
+		if name == "" || err != nil || info.IsDir() {
 
-		} else if _, err := fs.Stat(dist, name); err == nil {
+			files.ServeHTTP(w, r)
+			return
 
-			// Bundled assets carry content hashes in their names, so they never change in place.
-			w.Header().Set("Cache-Control", "public, max-age=31536000, immutable")
+		}
+
+		// Bundled assets carry content hashes in their names, so they never change in place.
+		w.Header().Set("Cache-Control", "public, max-age=31536000, immutable")
+
+		if servePrecompressed(w, r, dist, name) {
+
+			return
 
 		}
 

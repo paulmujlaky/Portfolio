@@ -1,5 +1,6 @@
 import tailwind from "bun-plugin-tailwind"
 import { cp, mkdir, readdir, rm } from "node:fs/promises"
+import { brotliCompressSync, constants } from "node:zlib"
 import externalFonts from "./external-fonts"
 
 const outdir = "dist"
@@ -38,6 +39,22 @@ if (!result.success) {
 
 // Fonts stay as plain files; bundling would inline the smaller one into the stylesheet.
 await cp("public", outdir, { recursive: true })
+
+// Precompressed copies let the server send small responses without compressing per request.
+for (const output of result.outputs) {
+
+	if (!/\.(js|css|svg)$/.test(output.path)) {
+
+		continue
+
+	}
+
+	const data = new Uint8Array(await output.arrayBuffer())
+
+	await Bun.write(`${output.path}.gz`, Bun.gzipSync(data, { level: 9 }))
+	await Bun.write(`${output.path}.br`, brotliCompressSync(data, { params: { [constants.BROTLI_PARAM_QUALITY]: 11 } }))
+
+}
 
 // Keeps the folder in git so the Go embed compiles before the first build.
 await Bun.write(`${outdir}/.gitkeep`, "")

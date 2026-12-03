@@ -12,12 +12,13 @@ type Server struct {
 
 	photos *photos.Store
 	siteURL string
+	index []byte
 
 }
 
 func New(store *photos.Store, dist fs.FS, siteURL string) http.Handler {
 
-	s := &Server{photos: store, siteURL: siteURL}
+	s := &Server{photos: store, siteURL: siteURL, index: readIndex(dist)}
 
 	mux := http.NewServeMux()
 
@@ -26,6 +27,7 @@ func New(store *photos.Store, dist fs.FS, siteURL string) http.Handler {
 	mux.HandleFunc("GET /robots.txt", s.handleRobots)
 	mux.HandleFunc("GET /sitemap.xml", s.handleSitemap)
 
+	mux.HandleFunc("GET /{$}", s.handleIndex)
 	mux.Handle("GET /", staticHandler(dist))
 
 	return withHeaders(mux)

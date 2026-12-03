@@ -73,11 +73,42 @@ const loadPhotos = async (signal: AbortSignal): Promise<PhotoSelection> => {
 
 }
 
+// The server writes the selection into the page so the hero needn't wait for an API round trip.
+const readEmbedded = (): PhotoSelection | null => {
+
+	const text = document.getElementById("photo-data")?.textContent
+
+	if (!text) {
+
+		return null
+
+	}
+
+	try {
+
+		return JSON.parse(text)
+
+	} catch {
+
+		return null
+
+	}
+
+}
+
+const embedded = readEmbedded()
+
 export const usePhotos = () => {
 
-	const [state, setState] = useState<PhotoState>({ status: "loading" })
+	const [state, setState] = useState<PhotoState>(embedded ? { status: "ready", data: embedded } : { status: "loading" })
 
 	useEffect(() => {
+
+		if (embedded) {
+
+			return
+
+		}
 
 		const controller = new AbortController()
 
